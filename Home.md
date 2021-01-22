@@ -41,17 +41,26 @@ Co-Design
 
 K8S编排调度
 
-### CF Server
+```### CF Server```
 
-收到事件通知时保存两份，uid.append(vid)，vid.append(uid)。后台计算线程不停计算sim(uid1, uid2)，sim(vid1, vid2)，尝试更新sim_topk。
+```收到事件通知时保存两份，uid.append(vid)，vid.append(uid)。后台计算线程不停计算sim(uid1, uid2)，sim(vid1, vid2)，尝试更新sim_topk。```
 
-存储有四部分，uid_seen_list， vid_seen_list，uid_sim_topk，vid_sim_topk。sim_topk需要落盘，seen_list写log即可。
+```存储有四部分，uid_seen_list， vid_seen_list，uid_sim_topk，vid_sim_topk。sim_topk需要落盘，seen_list写log即可。```
 
-实际上的空间消耗是vv数级别，以此来估计使用几天的数据计算，用的越久效果越好。
+```实际上的空间消耗是vv数级别，以此来估计使用几天的数据计算，用的越久效果越好。```
 
-收到事件通知时，进行一个bp，维护emb，具体计算图可以发布。emb落盘。
+```收到事件通知时，进行一个bp，维护emb，具体计算图可以发布。emb落盘。```
+
+更好的方案，直接向cf server发送共现数据，如item-item user-user
 
 ## Feature Generate DSL
 
 描述型语言
 后端可以操作pb，
+***
+
+***
+
+***
+
+***
