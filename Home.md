@@ -52,6 +52,7 @@ K8S编排调度
 ```收到事件通知时，进行一个bp，维护emb，具体计算图可以发布。emb落盘。```
 
 更好的方案，直接向cf server发送共现数据，如item-item user-user，因为session server中直接可以获取到
+how two deal with co-occurrence data
 
 ## Feature Generate DSL
 
