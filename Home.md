@@ -41,7 +41,11 @@ Co-Design
 
 K8S编排调度
 
-statistic algo tool：CF oneside-CF
+### CF Server
+
+收到事件通知时保存两份，uid.append(vid)，vid.append(uid)。后台计算线程不停计算sim(uid1, uid2)，sim(vid1, vid2)。
+
+实际上的空间消耗是vv数级别，以此来估计使用几天的数据计算，用的越久效果越好。
 
 ## Feature Generate DSL
 
